@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Arul Restaurant POS",
+  "description": "A high-performance restaurant POS system for Arul Restaurant, featuring dual-display support, integrated online catalog, and AI-powered recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
